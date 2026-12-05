@@ -9,10 +9,76 @@ title-block-style: none
 <div role="main">
 <div class="site-container page-shell">
 <header class="page-hero"><div class="kicker">Academic output</div><h1>Publications</h1></header>
-<section class="empty-state" aria-labelledby="publications-empty-title"><span class="empty-line" aria-hidden="true"></span><div class="kicker">Coming soon</div><h2 id="publications-empty-title">Publications will appear here.</h2><p>A curated publication list will be added here. In the meantime, please visit my Google Scholar profile for current research outputs.</p><a class="btn-primary-site publications-scholar-link" href="https://scholar.google.com/citations?user=w1ew_qMAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">View Google Scholar <span aria-hidden="true">↗</span></a></section>
-<!-- Example for adding a real publication (remove comment markers and replace everything):
-<article class="topic"><div class="topic-index">2026 / Journal</div><div><h2>Verified paper title</h2><p>Eunji Kim, Coauthors. Journal Name. <a href="https://doi.org/REAL_DOI">DOI ↗</a></p></div></article>
--->
+<style>
+/* Publications: compact bibliography, scoped to this page */
+.publication-list { color: var(--navy, #203b54); }
+.publication-list .pub-group { margin: 0 0 35px; }
+.publication-list .pub-group-heading { display: flex; align-items: baseline; flex-wrap: wrap; gap: 7px 12px; color: #356e77; font-size: 1rem; font-weight: 800; letter-spacing: .045em; text-transform: uppercase; margin: 0; padding: 2px 0 12px 12px; border-left: 3px solid #86ada9; line-height: 1.5; }
+.publication-list .pub-group-index { font-size: .72rem; font-weight: 600; letter-spacing: .06em; color: #526d76; }
+.publication-list .pub-entry { display: grid; grid-template-columns: 75px minmax(0, 1fr); gap: 20px; align-items: start; padding: 23px 0; border-top: 1px solid var(--border, #d2dddf); }
+.publication-list .pub-year { font-size: .83rem; font-weight: 750; letter-spacing: .03em; color: #356e77; padding-top: 3px; }
+.publication-list .pub-title { font-size: 1.13rem; font-weight: 750; line-height: 1.42; color: var(--navy, #203b54); margin: 0 0 8px; letter-spacing: -.015em; }
+.publication-list .pub-title a { color: inherit; text-decoration: none; }
+.publication-list .pub-title a:hover, .publication-list .pub-title a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+.publication-list .pub-authors { font-size: .90rem; line-height: 1.65; margin: 0 0 8px; }
+.publication-list .pub-authors strong { font-weight: 800; color: var(--navy, #203b54); }
+.publication-list .pub-meta { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 12px; row-gap: 4px; font-size: .85rem; line-height: 1.6; margin: 0; }
+.publication-list .pub-journal { color: #356e77; font-weight: 650; }
+.publication-list .pub-doi { color: #356e77; text-decoration: underline; text-underline-offset: 3px; font-size: .78rem; font-weight: 650; white-space: nowrap; }
+.publication-list .pub-group:last-of-type { margin-bottom: 20px; }
+.publication-list .pub-scholar { border-top: 1px solid var(--border, #d2dddf); padding-top: 17px; }
+.publication-list .pub-scholar a { font-size: .85rem; }
+@media (max-width: 720px) {
+  .publication-list .pub-group { margin-bottom: 27px; }
+  .publication-list .pub-group-heading { font-size: .92rem; padding-bottom: 9px; }
+  .publication-list .pub-entry { grid-template-columns: 1fr; gap: 5px; padding: 18px 0; }
+  .publication-list .pub-year { font-size: .77rem; padding-top: 0; }
+  .publication-list .pub-title { font-size: 1.03rem; }
+  .publication-list .pub-authors { font-size: .86rem; }
+  .publication-list .pub-meta { font-size: .81rem; }
+}
+</style>
+<div class="publication-list" aria-label="Peer-reviewed journal articles">
+<section class="pub-group" aria-labelledby="international-publications">
+  <h2 class="pub-group-heading" id="international-publications">International Journal Articles <span class="pub-group-index">SCI / SCIE</span></h2>
+  <article class="pub-entry">
+    <div class="pub-year">2026</div>
+    <div>
+      <h3 class="pub-title"><a href="https://doi.org/10.1016/j.atmosres.2026.108988" target="_blank" rel="noopener noreferrer">Added value of dynamical downscaling in sub-seasonal tropical cyclone forecast</a></h3>
+      <p class="pub-authors">Taehyung Kim, <strong>Eunji Kim</strong>, Haerin Park, Dong-Hyun Cha, Johan Lee.</p>
+      <p class="pub-meta"><span><i class="pub-journal">Atmospheric Research</i>, 338, 108988.</span><a class="pub-doi" href="https://doi.org/10.1016/j.atmosres.2026.108988" target="_blank" rel="noopener noreferrer" aria-label="Open DOI for Added value of dynamical downscaling in sub-seasonal tropical cyclone forecast">DOI <span aria-hidden="true">↗</span></a></p>
+    </div>
+  </article>
+  <article class="pub-entry">
+    <div class="pub-year">2025</div>
+    <div>
+      <h3 class="pub-title"><a href="https://doi.org/10.1007/s00382-025-07627-6" target="_blank" rel="noopener noreferrer">Multimodel GCM-RCM ensemble-based projections of tropical cyclone activities over CORDEX East Asia domain</a></h3>
+      <p class="pub-authors"><strong>Eunji Kim</strong>, Taehyung Kim, Taeho Mun, Seok-Woo Shin, Minkyu Lee, Dong-Hyun Cha, Eun-Chul Chang, Joong-Bae Ahn, Seung-Ki Min, Jin-Uk Kim, Young-Hwa Byun.</p>
+      <p class="pub-meta"><span><i class="pub-journal">Climate Dynamics</i>, 63, 143.</span><a class="pub-doi" href="https://doi.org/10.1007/s00382-025-07627-6" target="_blank" rel="noopener noreferrer" aria-label="Open DOI for Multimodel GCM-RCM ensemble-based projections of tropical cyclone activities over CORDEX East Asia domain">DOI <span aria-hidden="true">↗</span></a></p>
+    </div>
+  </article>
+  <article class="pub-entry">
+    <div class="pub-year">2023</div>
+    <div>
+      <h3 class="pub-title"><a href="https://doi.org/10.1007/s00382-023-06705-x" target="_blank" rel="noopener noreferrer">Characteristics of tropical cyclones over the western North Pacific related to extreme ENSO and a climate regime shift in sub-seasonal forecasting with GloSea5</a></h3>
+      <p class="pub-authors">Taehyung Kim, <strong>Eunji Kim</strong>, Minkyu Lee, Dong-Hyun Cha, Sang-Min Lee, Johan Lee, Kyung-On Boo.</p>
+      <p class="pub-meta"><span><i class="pub-journal">Climate Dynamics</i>, 61, 2637–2653.</span><a class="pub-doi" href="https://doi.org/10.1007/s00382-023-06705-x" target="_blank" rel="noopener noreferrer" aria-label="Open DOI for Characteristics of tropical cyclones over the western North Pacific related to extreme ENSO and a climate regime shift in sub-seasonal forecasting with GloSea5">DOI <span aria-hidden="true">↗</span></a></p>
+    </div>
+  </article>
+</section>
+<section class="pub-group" aria-labelledby="domestic-publications">
+  <h2 class="pub-group-heading" id="domestic-publications">Domestic Journal Articles <span class="pub-group-index">KCI</span></h2>
+  <article class="pub-entry">
+    <div class="pub-year">2021</div>
+    <div>
+      <h3 class="pub-title"><a href="https://doi.org/10.14383/cri.2021.16.2.123" target="_blank" rel="noopener noreferrer">Analysis of synoptic patterns of abnormally high number of typhoons affecting the Korean Peninsula in 2019</a></h3>
+      <p class="pub-authors"><strong>Eunji Kim</strong>, Minkyu Lee, Taehyung Kim, Dong-Hyun Cha, Eun-Chul Chang.</p>
+      <p class="pub-meta"><span><i class="pub-journal">Journal of Climate Research</i>, 16(2), 123–132.</span><a class="pub-doi" href="https://doi.org/10.14383/cri.2021.16.2.123" target="_blank" rel="noopener noreferrer" aria-label="Open DOI for Analysis of synoptic patterns of abnormally high number of typhoons affecting the Korean Peninsula in 2019">DOI <span aria-hidden="true">↗</span></a></p>
+    </div>
+  </article>
+</section>
+<div class="pub-scholar"><a class="btn-scholar-site" href="https://scholar.google.com/citations?user=w1ew_qMAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a></div>
+</div>
 </div>
 </div>
 ```
